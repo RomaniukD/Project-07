@@ -1,0 +1,33 @@
+.t1 {
+    color: pink;
+}
+
+#opis, 
+#foto {
+    border: 1px solid black;
+    margin: 10px;
+    background-color: rgb(128, 128, 128);
+    transition: 0.5s;
+}
+
+#opis {
+    font-size: xx-large;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#opis:hover {
+    background-color:rgb(89, 89, 89);
+    transition: 0.5s;
+}
+
+#foto {
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px black;
+    width: 200px;
+    height: 200px;
+}
+
+#foto:hover {
+    transform: scale(104%);
+    transition: 1s;
+}
